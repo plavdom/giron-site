@@ -74,6 +74,12 @@ header{position:sticky;top:0;background:rgba(252,252,250,.92);backdrop-filter:bl
 .feat div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:14px 16px;font-size:14px}
 .prod-ecode .feat div{background:#fff;border-color:var(--line)}
 .feat b{display:block;font-size:15px;margin-bottom:4px}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px;align-items:start}
+.shots figure{margin:0}
+.shots img{width:100%;border-radius:10px;display:block}
+.shots figcaption{font-size:12.5px;margin-top:6px;color:inherit;opacity:.65}
+.prod-etalon .shots img{border:1px solid rgba(255,255,255,.2)}
+.prod-ecode .shots img{border:1px solid var(--line)}
 .prod .files{display:flex;flex-wrap:wrap;gap:12px}
 .files a{display:inline-block;padding:9px 18px;border-radius:8px;font-size:14px;text-decoration:none;font-weight:600}
 .prod-etalon .files a{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.25)}
@@ -206,6 +212,10 @@ footer .container{display:flex;justify-content:space-between;flex-wrap:wrap;gap:
         <div><b>Электронная подпись</b>акты взвешивания подписываются ПЭП</div>
         <div><b>ФГИС УТКО</b>автоматическая отправка данных в систему</div>
       </div>
+      <div class="shots">
+        <figure><img src="img/products/etalon_weighings.png" alt="eTalon — реестр взвешиваний" loading="lazy"><figcaption>Реестр взвешиваний: ТС, перевозчик, масса</figcaption></figure>
+        <figure><img src="img/products/etalon_photo.png" alt="eTalon — фотофиксация взвешивания" loading="lazy"><figcaption>Фотофиксация каждого взвешивания</figcaption></figure>
+      </div>
       <div class="files">
         <a href="/static/Doc/manual_etalon.pdf">Описание функциональных характеристик (PDF)</a>
         <a href="/static/Price/price_etalon.xlsx">Стоимость (XLSX)</a>
@@ -221,6 +231,10 @@ footer .container{display:flex;justify-content:space-between;flex-wrap:wrap;gap:
         <div><b>Доступ к договору</b>сведения по договору абонента — онлайн</div>
         <div><b>Дистанционное взаимодействие</b>обращения и документы в электронной форме</div>
         <div><b>Для абонентов РО</b>интерфейс, понятный потребителю услуги</div>
+      </div>
+      <div class="shots">
+        <figure><img src="img/products/ecode_dashboard.png" alt="eCode — дашборд личного кабинета" loading="lazy"><figcaption>Личный кабинет: начисления и оплаты наглядно</figcaption></figure>
+        <figure><img src="img/products/ecode_charges.png" alt="eCode — реестр начислений" loading="lazy"><figcaption>Реестр начислений с платежами</figcaption></figure>
       </div>
       <div class="files">
         <a href="/static/Doc/manual_ecode.pdf">Описание функциональных характеристик (PDF)</a>
