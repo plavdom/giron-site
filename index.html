@@ -66,6 +66,8 @@ header{position:sticky;top:0;background:rgba(252,252,250,.92);backdrop-filter:bl
 .prod{border-radius:20px;padding:48px;margin-top:36px;position:relative;overflow:hidden}
 .prod-etalon{background:linear-gradient(135deg,#20313C 0%,#1E2422 100%);color:#fff}
 .prod-ecode{background:var(--teal-soft)}
+.prod-billberry{background:#fff;border:2px solid var(--orange)}
+.prod-billberry .feat div{background:var(--orange-soft);border-color:#F8D3BE}
 .prod h3{font-size:30px;font-weight:800}
 .prod .sub{font-size:16px;margin:14px 0 22px;max-width:640px}
 .prod-etalon .sub{color:#C6D2CE}
@@ -242,6 +244,23 @@ footer .container{display:flex;justify-content:space-between;flex-wrap:wrap;gap:
         <a href="https://disk.yandex.ru/d/rI4v9Y2CHncdiw">Дистрибутив ПО</a>
       </div>
     </div>
+
+    <div class="prod prod-billberry">
+      <span class="badge">БИЛЛИНГ ДЛЯ РЕГИОНАЛЬНОГО ОПЕРАТОРА</span>
+      <h3>Billberry Billing — договоры, начисления, платежи под контролем</h3>
+      <p class="sub">Компактная система для расчётов и учёта договоров ТКО, автоматизирующая ключевые процессы регионального оператора. Web-портал: без установки, работа через браузер с любого устройства.</p>
+      <div class="feat">
+        <div><b>Контрагенты и объекты</b>реестр отходообразователей: организации и объекты недвижимости с иерархией</div>
+        <div><b>Договоры</b>реестр договоров, автоматические задачи сотрудникам, шаблоны в быстром доступе</div>
+        <div><b>Места накопления ТКО</b>гибкий расчёт нормативов объёма вывоза по графикам и характеристикам</div>
+        <div><b>Начисления и платежи</b>массовый расчёт начислений, автоматическая разноска поступивших платежей</div>
+        <div><b>Дебиторская задолженность</b>учёт, направление претензий и урегулирование</div>
+        <div><b>Интеграции через REST API</b>ФГИС УТКО, 1С-Бухгалтерия, логистические системы</div>
+      </div>
+      <div class="shots">
+        <figure style="grid-column:1/-1"><img src="img/products/billberry_schema.png" alt="Billberry Billing — бизнес-процесс" loading="lazy"><figcaption>Бизнес-процесс: договоры → начисления → платежи → документы → аналитика</figcaption></figure>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -310,12 +329,12 @@ footer .container{display:flex;justify-content:space-between;flex-wrap:wrap;gap:
       <svg style="position:absolute;right:-40px;top:-40px;opacity:.25" width="220" height="220" viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="none" stroke="#F26522" stroke-width="6"/><circle cx="50" cy="50" r="24" fill="none" stroke="#4FB3A1" stroke-width="6"/></svg>
       <h2>Обсудить проект</h2>
       <p>Расскажите о задаче — региональный оператор, полигон, сортировочный комплекс или предприятие, которому нужна ИТ-инфраструктура. Вернёмся с оценкой сроков и стоимости.</p>
-      <form action="mailto:info@gironit.ru" method="post" enctype="text/plain">
+      <form action="mailto:mail@gironit.ru" method="post" enctype="text/plain">
         <input type="text" name="name" placeholder="Ваше имя и организация" required>
         <input type="email" name="email" placeholder="E-mail для ответа" required>
         <button class="btn" type="submit">Отправить запрос</button>
       </form>
-      <p class="cta-note">Или напишите напрямую: info@gironit.ru</p>
+      <p class="cta-note">Или напишите напрямую: mail@gironit.ru · +7 937 207 62 34</p>
     </div>
   </div>
 </section>
@@ -323,7 +342,8 @@ footer .container{display:flex;justify-content:space-between;flex-wrap:wrap;gap:
 <footer>
   <div class="container">
     <div>© ООО «Гирон» · gironit.ru</div>
-    <div>ИТ-инфраструктура · Разработка ПО · 1С · ТКО</div>
+    <div>mail@gironit.ru · +7 937 207 62 34</div>
+    <div>Самара, ул. Братьев Коростелевых, д. 3, лит. Аа1, ком. 208</div>
   </div>
 </footer>
 
