@@ -84,7 +84,12 @@ header{position:sticky;top:0;background:rgba(252,252,250,.92);backdrop-filter:bl
 
 /* ---------- about / certs ---------- */
 .about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:44px;margin-top:40px;align-items:start}
-.cert-note{background:var(--card);border-radius:16px;padding:26px;color:var(--ink-2);font-size:15px;border-left:4px solid var(--teal)}
+/* ---------- certs ---------- */
+.certs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+.certs a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.certs img{width:100%;height:230px;object-fit:cover;display:block;transition:transform .25s}
+.certs a:hover img{transform:scale(1.04)}
+.cert-note{background:var(--card);border-radius:16px;padding:26px;color:var(--ink-2);font-size:15px;border-left:4px solid var(--teal);margin-top:28px;max-width:720px}
 
 /* ---------- partners ---------- */
 .partners{display:flex;flex-wrap:wrap;gap:16px;margin-top:36px}
@@ -238,8 +243,34 @@ footer .container{display:flex;justify-content:space-between;flex-wrap:wrap;gap:
       </div>
       <div class="cert-note">
         <b>Квалификация подтверждена документально.</b><br>
-        Сотрудники компании сертифицированы по направлениям: 1С:Предприятие, сетевая инфраструктура, информационная безопасность, cloud-платформы партнёров. Полный реестр сертификатов — по запросу.
+        Сертификаты 1С:Профессионал и 1С:Специалист, MikroTik (MTCNA, MTCSE, MTCRE), UserGate, Microsoft Certified. Полный реестр — по запросу.
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTS -->
+<section id="certs" style="padding-top:0">
+  <div class="container">
+    <span class="kicker">Сертификаты</span>
+    <h2>Сертификаты наших сотрудников</h2>
+    <div class="certs">
+      <a href="img/certs/cert_01.jpg" target="_blank"><img src="img/certs/cert_01.jpg" alt="Сертификат 1С:Профессионал" loading="lazy"></a>
+      <a href="img/certs/cert_02.jpg" target="_blank"><img src="img/certs/cert_02.jpg" alt="Сертификат MikroTik MTCNA" loading="lazy"></a>
+      <a href="img/certs/cert_03.jpg" target="_blank"><img src="img/certs/cert_03.jpg" alt="Сертификат 1С:Профессионал" loading="lazy"></a>
+      <a href="img/certs/cert_04.jpg" target="_blank"><img src="img/certs/cert_04.jpg" alt="Сертификат 1С:Профессионал" loading="lazy"></a>
+      <a href="img/certs/cert_05.jpg" target="_blank"><img src="img/certs/cert_05.jpg" alt="Сертификат 1С:Профессионал" loading="lazy"></a>
+      <a href="img/certs/cert_06.jpg" target="_blank"><img src="img/certs/cert_06.jpg" alt="Сертификат 1С:Специалист" loading="lazy"></a>
+      <a href="img/certs/cert_07.jpg" target="_blank"><img src="img/certs/cert_07.jpg" alt="Сертификат UserGate" loading="lazy"></a>
+      <a href="img/certs/cert_08.jpg" target="_blank"><img src="img/certs/cert_08.jpg" alt="Сертификат UserGate" loading="lazy"></a>
+      <a href="img/certs/cert_09.jpg" target="_blank"><img src="img/certs/cert_09.jpg" alt="Сертификат MikroTik MTCNA" loading="lazy"></a>
+      <a href="img/certs/cert_10.jpg" target="_blank"><img src="img/certs/cert_10.jpg" alt="Сертификат MikroTik MTCNA" loading="lazy"></a>
+      <a href="img/certs/cert_11.jpg" target="_blank"><img src="img/certs/cert_11.jpg" alt="Сертификат MikroTik MTCSE" loading="lazy"></a>
+      <a href="img/certs/cert_12.jpg" target="_blank"><img src="img/certs/cert_12.jpg" alt="Сертификат MikroTik MTCRE" loading="lazy"></a>
+      <a href="img/certs/cert_13.jpg" target="_blank"><img src="img/certs/cert_13.jpg" alt="Сертификат 1С:Специалист" loading="lazy"></a>
+      <a href="img/certs/cert_14.jpg" target="_blank"><img src="img/certs/cert_14.jpg" alt="Сертификат 1С:Специалист" loading="lazy"></a>
+      <a href="img/certs/cert_15.jpg" target="_blank"><img src="img/certs/cert_15.jpg" alt="Сертификат 1С:Профессионал" loading="lazy"></a>
+      <a href="img/certs/cert_16.jpg" target="_blank"><img src="img/certs/cert_16.jpg" alt="Сертификат Microsoft Certified Solutions Associate" loading="lazy"></a>
     </div>
   </div>
 </section>
